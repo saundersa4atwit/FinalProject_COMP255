@@ -9,7 +9,7 @@ x = np.linspace(-5, 5, 100)
 
 
 # USER INPUT ---------------------------------------------------------
-family = "Sine"  # Change only this line to change function type 
+family = "Gaussian"  # Change only this line to change function type 
 equations = {
     "Linear": -0.8 * x + 1,
     "Quadratic": -1.2 * (x + 1)**2 + 5,
@@ -21,7 +21,7 @@ equations = {
 y = equations[family]
 
 # Add noise using the same method as the training data.
-noise = 0.0
+noise = 0.1
 # --------------------------------------------------------------------
 
 rng = np.random.default_rng(0)
